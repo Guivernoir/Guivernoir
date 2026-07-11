@@ -23,13 +23,6 @@ HydraSim models process physics, sensors, actuators, faults, drift, maintenance 
 
 **Primary technologies:** Python, Modbus TCP, SvelteKit, TypeScript
 
-## Supporting projects
-
-| Project | Focus | Technologies |
-|---|---|---|
-| [Bastion](https://github.com/Guivernoir/Bastion) | Post-quantum cryptography and defensive systems engineering | Rust |
-| [Sentinel](https://github.com/Guivernoir/Sentinel) | Deterministic HTTP security-header analysis | Python |
-
 ## Background
 
 - **Industrial manufacturing:** quality inspection, production flow, operational constraints, and process deviations
